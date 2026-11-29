@@ -2,12 +2,13 @@
 
 ## Community Meetings
 
-Community meetings take place *every 1st Wednesday of the month, at 5PM UTC*.
+> [!IMPORTANT]
+> Community meetings were [suspended](https://github.com/DependencyTrack/dependency-track/discussions/8144) in November 2026.
 
-Current meeting details, including agenda and connection information, can be found in the [OWASP Software Supply Chain Community Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_884decde5a152902bb51a62f89550d0f3748484534f08c63792f2e654f2a7ebc@group.calendar.google.com&ctz=UTC).
+Community meetings **used to** take place *every 1st Wednesday of the month, at 5PM UTC*.
 
-Community meetings are recorded, and recordings are uploaded to YouTube within one or two days.
-A playlist with all previous meeting recordings can be found here:
+Meetings were recorded and uploaded to YouTube.
+A playlist with all recordings can be found here:
 
 [![Community Meeting Thumbnail](.github/images/community-meeting-thumbnail.jpg)](https://www.youtube.com/playlist?list=PLQhgERhSEs97X4LRC_wc4Z3Sr9soAayJR)
 
